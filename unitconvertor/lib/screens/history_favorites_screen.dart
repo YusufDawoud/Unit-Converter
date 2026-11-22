@@ -100,7 +100,7 @@ class _HistoryFavoritesScreenState extends State<HistoryFavoritesScreen> {
 
     return ListView.separated(
       itemCount: controller.favorites.length,
-      separatorBuilder: (_, __) => const SizedBox(height: 8),
+      separatorBuilder: (_, _) => const SizedBox(height: 8),
       itemBuilder: (context, index) {
         final favorite = controller.favorites[index];
         final category = ConverterCatalog.byId(favorite.categoryId);
@@ -162,7 +162,7 @@ class _HistoryFavoritesScreenState extends State<HistoryFavoritesScreen> {
 
     return ListView.separated(
       itemCount: controller.history.length,
-      separatorBuilder: (_, __) => const SizedBox(height: 8),
+      separatorBuilder: (_, _) => const SizedBox(height: 8),
       itemBuilder: (context, index) {
         final historyItem = controller.history[index];
         final category = ConverterCatalog.byId(historyItem.categoryId);

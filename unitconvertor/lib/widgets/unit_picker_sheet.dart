@@ -81,7 +81,7 @@ class _UnitPickerSheetState extends State<UnitPickerSheet> {
                 child: ListView.separated(
                   controller: scrollController,
                   itemCount: filteredUnits.length,
-                  separatorBuilder: (_, __) => const SizedBox(height: 6),
+                  separatorBuilder: (_, _) => const SizedBox(height: 6),
                   itemBuilder: (context, index) {
                     final unit = filteredUnits[index];
                     final selected = unit.id == widget.selectedUnitId;
