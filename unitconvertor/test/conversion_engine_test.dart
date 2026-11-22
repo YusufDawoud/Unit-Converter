@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:multi_converter/data/converter_catalog.dart';
-import 'package:multi_converter/services/conversion_engine.dart';
-import 'package:multi_converter/state/converter_controller.dart';
+import 'package:unitconvertor/data/converter_catalog.dart';
+import 'package:unitconvertor/services/conversion_engine.dart';
+import 'package:unitconvertor/state/converter_controller.dart';
 
 void main() {
   group('ConversionEngine', () {
